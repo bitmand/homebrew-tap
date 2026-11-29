@@ -1,30 +1,30 @@
 class TapToLatest < Formula
   desc "Generates a Homebrew formula from the latest GitHub release of a repo"
   homepage "https://github.com/bitmand/tap-to-latest"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/bitmand/tap-to-latest/releases/download/v#{version}/tap-to-latest-v#{version}-darwin-arm64.tar.gz"
-      sha256 "63f2524c2ea1e8d31a3767b371ccf5374a64a31bc91548671e828d2ccca650a2"
+      sha256 "51677900d90415dae5c432ecd07a734790064c1b3d65c4c24393ac4183d6eaa0"
     end
 
     on_intel do
       url "https://github.com/bitmand/tap-to-latest/releases/download/v#{version}/tap-to-latest-v#{version}-darwin-x86_64.tar.gz"
-      sha256 "fa4744df58151e666d6079f58ab6f037d3e4677c010ffb602bf75e491433dc40"
+      sha256 "2b02f61add99b12c6254320b78143f5487736fca1df2827db7468de0671dc67f"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/bitmand/tap-to-latest/releases/download/v#{version}/tap-to-latest-v#{version}-linux-arm64.tar.gz"
-      sha256 "0570f396d3e0e93eca6e189966da95ff49bba38f4cd6e84777b5062f3577c5a0"
+      sha256 "3378fa8c3b5dd38fc4b717c2b8065cd044349b35e7ae48b19c401aefd1a3eee6"
     end
 
     on_intel do
       url "https://github.com/bitmand/tap-to-latest/releases/download/v#{version}/tap-to-latest-v#{version}-linux-x86_64.tar.gz"
-      sha256 "60ac565a6e443ed7460eec0e1d55d48437e309cc67bb191631098837aa4833e1"
+      sha256 "6b4632028dd7333d459ef57ad202a39157ef8991818d52d946163a03a752aacc"
     end
   end
 
